@@ -14,7 +14,7 @@ ALLOWED_HOSTS = ['localhost',
                  '127.0.0.1:8000']
 
 
-# Application definition
+# Application definit
 
 INSTALLED_APPS = [
     'api.apps.ApiConfig',
